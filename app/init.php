@@ -1,5 +1,5 @@
 <?php
-// Configuration de Flight et connexion à la base SQLite.
+
 require_once dirname(__DIR__) . '/databases/init.php';
 
 Flight::register('db', 'PDO', ['sqlite:' . dirname(__DIR__) . '/data/shop.db'], function (PDO $pdo) {

@@ -31,7 +31,7 @@ function fiche_produit(int $id): ?array
     return $st->fetch() ?: null;
 }
 
-/** Autres produits, ceux de la même catégorie en premier. */
+
 function produits_similaires(int $id, int $categorieId, int $limite): array
 {
     $st = Flight::db()->prepare(

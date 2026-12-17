@@ -1,5 +1,5 @@
 <?php
-/** Contrôleur des pages publiques de la boutique. */
+
 class BoutiqueController
 {
     public static function enregistrerRoutes(): void

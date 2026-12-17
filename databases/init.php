@@ -1,9 +1,5 @@
 <?php
-/**
- * Initialise la base SQLite de la boutique.
- * Exécution : php databases/init.php
- * Attention : cette commande recrée les tables et efface les données existantes.
- */
+
 function initialiser_base_boutique(PDO $pdo): void
 {                                                                                                                   
     $pdo = new PDO('sqlite:' . __DIR__ . '/app.sqlite');
